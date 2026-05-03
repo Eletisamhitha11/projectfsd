@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Learning Platform - Code Executor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🌍 LearnVerse</h2>
+  <div class="nav-links">
+    <a href="map.html" class="btn-home">Back to Map</a>
+  </div>
+  <div class="stats">
+    <span>XP: <b id="xp">0</b></span>
+    <span>Level: <b id="level">1</b></span>
+  </div>
+</nav>
+
+<section class="language-header executor-header">
+  <h1>💻 Code Executor</h1>
+  <p>Test your solutions and see real-time results</p>
+</section>
+
+<section class="executor-container">
+  <div class="executor-header-section">
+    <h2>Test Your Code</h2>
+    <div class="language-selector">
+      <label>Select Language:</label>
+      <select id="languageSelect" onchange="updateLanguage()">
+        <option value="javascript">JavaScript</option>
+        <option value="python">Python (Skulpt)</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="executor-content">
+    <div class="editor-section">
+      <h3>📝 Code Editor</h3>
+      <textarea id="codeEditor" class="code-editor" placeholder="Write your code here...">// Example: Palindrome Checker in JavaScript
+function isPalindrome(s) {
+  const cleaned = s.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+  return cleaned === cleaned.split('').reverse().join('');
+}
+
+console.log(isPalindrome("racecar")); // true
+console.log(isPalindrome("hello")); // false</textarea>
+    </div>
+
+    <div class="executor-controls">
+      <button class="btn-run" onclick="runCode()">▶️ Run Code</button>
+      <button class="btn-clear" onclick="clearCode()">🗑️ Clear</button>
+      <button class="btn-copy" onclick="copyCode()">📋 Copy</button>
+    </div>
+
+    <div class="output-section">
+      <h3>📤 Output</h3>
+      <div id="output" class="code-output">
+        <p class="placeholder">Output will appear here...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Code Templates Section -->
+<section class="templates-section">
+  <h2>📚 Solution Templates</h2>
+  <div class="templates-grid">
+    
+    <div class="template-card" onclick="loadTemplate('palindrome')">
+      <h3>Palindrome Checker</h3>
+      <p>Check if a string reads the same forwards and backwards</p>
+      <span class="difficulty-badge easy-badge">Easy</span>
+    </div>
+
+    <div class="template-card" onclick="loadTemplate('fizzbuzz')">
+      <h3>FizzBuzz</h3>
+      <p>Print numbers with conditional replacements</p>
+      <span class="difficulty-badge easy-badge">Easy</span>
+    </div>
+
+    <div class="template-card" onclick="loadTemplate('twosum')">
+      <h3>Two Sum</h3>
+      <p>Find two numbers that add to a target</p>
+      <span class="difficulty-badge medium-badge">Medium</span>
+    </div>
+
+    <div class="template-card" onclick="loadTemplate('reverse')">
+      <h3>Reverse String</h3>
+      <p>Reverse a string without built-in functions</p>
+      <span class="difficulty-badge medium-badge">Medium</span>
+    </div>
+
+    <div class="template-card" onclick="loadTemplate('binarysearch')">
+      <h3>Binary Search</h3>
+      <p>Search in a sorted array efficiently</p>
+      <span class="difficulty-badge hard-badge">Hard</span>
+    </div>
+
+    <div class="template-card" onclick="loadTemplate('substring')">
+      <h3>Longest Substring</h3>
+      <p>Find longest substring without repeating chars</p>
+      <span class="difficulty-badge hard-badge">Hard</span>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  🚀 Learn like a game | 🎮 Play with knowledge
+</footer>
+
+<script src="executor.js"></script>
+</body>
+</html>

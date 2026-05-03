@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Learning Platform - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🌍 LearnVerse</h2>
+  <div class="nav-links">
+    <a href="index.html" class="btn-home">Home</a>
+    <a href="map.html" class="btn-home">Learning Map</a>
+  </div>
+  <div class="stats">
+    <span>XP: <b id="xp">0</b></span>
+    <span>Level: <b id="level">1</b></span>
+  </div>
+</nav>
+
+<section class="dashboard-container">
+  <!-- Dashboard Tabs -->
+  <div class="dashboard-tabs">
+    <button class="tab-btn active" onclick="switchTab('profile')">👤 Profile</button>
+    <button class="tab-btn" onclick="switchTab('levels')">⭐ Levels & Achievements</button>
+    <button class="tab-btn" onclick="switchTab('settings')">⚙️ Settings</button>
+  </div>
+
+  <!-- Profile Tab -->
+  <div id="profile-tab" class="tab-content active">
+    <div class="profile-header">
+      <h1>Your Profile</h1>
+    </div>
+    
+    <div class="profile-card">
+      <div class="profile-avatar">
+        <div class="avatar-placeholder">👨‍💻</div>
+      </div>
+      
+      <div class="profile-info">
+        <div class="profile-section">
+          <h3>User Information</h3>
+          <div class="info-row">
+            <label>Username:</label>
+            <input type="text" id="username" value="Programmer" class="profile-input">
+          </div>
+          <div class="info-row">
+            <label>Email:</label>
+            <input type="email" id="email" value="learner@learnverse.com" class="profile-input">
+          </div>
+          <div class="info-row">
+            <label>Full Name:</label>
+            <input type="text" id="fullname" value="Future Developer" class="profile-input">
+          </div>
+          <div class="info-row">
+            <label>Member Since:</label>
+            <span class="read-only">January 2026</span>
+          </div>
+        </div>
+
+        <div class="profile-section">
+          <h3>Learning Stats</h3>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <h4>Total XP</h4>
+              <p id="totalXp">0</p>
+            </div>
+            <div class="stat-box">
+              <h4>Current Level</h4>
+              <p id="currentLevel">1</p>
+            </div>
+            <div class="stat-box">
+              <h4>Courses Completed</h4>
+              <p id="coursesCompleted">0</p>
+            </div>
+            <div class="stat-box">
+              <h4>Problems Solved</h4>
+              <p id="problemsSolved">0</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-section">
+          <h3>Learning Progress</h3>
+          <div class="progress-item">
+            <label>Java</label>
+            <div class="progress-bar">
+              <div class="progress-fill" id="javaProgress" style="width: 0%"></div>
+            </div>
+            <span id="javaPercent">0%</span>
+          </div>
+          <div class="progress-item">
+            <label>Python</label>
+            <div class="progress-bar">
+              <div class="progress-fill" id="pythonProgress" style="width: 0%"></div>
+            </div>
+            <span id="pythonPercent">0%</span>
+          </div>
+          <div class="progress-item">
+            <label>JavaScript</label>
+            <div class="progress-bar">
+              <div class="progress-fill" id="jsProgress" style="width: 0%"></div>
+            </div>
+            <span id="jsPercent">0%</span>
+          </div>
+        </div>
+
+        <button class="btn-save" onclick="saveProfile()">💾 Save Changes</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Levels & Achievements Tab -->
+  <div id="levels-tab" class="tab-content">
+    <div class="levels-header">
+      <h1>Levels & Achievements</h1>
+    </div>
+
+    <div class="level-section">
+      <h2>Your Current Level</h2>
+      <div class="level-card">
+        <div class="level-display">
+          <div class="level-number" id="levelNumber">1</div>
+          <div class="level-info">
+            <h3>Level <span id="levelNum">1</span></h3>
+            <p id="levelTitle">Novice Programmer</p>
+            <div class="xp-progress">
+              <div class="xp-bar">
+                <div class="xp-fill" id="xpFill" style="width: 0%"></div>
+              </div>
+              <span id="xpText">0 / 50 XP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="achievements-section">
+      <h2>Badges & Achievements</h2>
+      <div class="achievements-grid">
+        <div class="achievement-card unlocked">
+          <div class="achievement-icon">🎯</div>
+          <h4>First Steps</h4>
+          <p>Complete your first lesson</p>
+        </div>
+        <div class="achievement-card" id="ach-five-lessons">
+          <div class="achievement-icon">📚</div>
+          <h4>Knowledge Seeker</h4>
+          <p>Complete 5 lessons</p>
+        </div>
+        <div class="achievement-card" id="ach-first-problem">
+          <div class="achievement-icon">🧩</div>
+          <h4>Problem Solver</h4>
+          <p>Solve your first problem</p>
+        </div>
+        <div class="achievement-card" id="ach-ten-problems">
+          <div class="achievement-icon">⚡</div>
+          <h4>Code Master</h4>
+          <p>Solve 10 problems</p>
+        </div>
+        <div class="achievement-card" id="ach-level-five">
+          <div class="achievement-icon">👑</div>
+          <h4>Rising Star</h4>
+          <p>Reach Level 5</p>
+        </div>
+        <div class="achievement-card" id="ach-all-languages">
+          <div class="achievement-icon">🌍</div>
+          <h4>Polyglot</h4>
+          <p>Learn all 3 languages</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="milestones-section">
+      <h2>Milestones</h2>
+      <div class="milestone-timeline">
+        <div class="milestone">
+          <div class="milestone-marker completed"></div>
+          <div class="milestone-content">
+            <h4>Level 1 Reached</h4>
+            <p>🎉 Congratulations! You're on your learning journey.</p>
+          </div>
+        </div>
+        <div class="milestone" id="milestone-level5">
+          <div class="milestone-marker"></div>
+          <div class="milestone-content">
+            <h4>Level 5 Achievement</h4>
+            <p>🚀 You'll be a true programmer!</p>
+          </div>
+        </div>
+        <div class="milestone" id="milestone-level10">
+          <div class="milestone-marker"></div>
+          <div class="milestone-content">
+            <h4>Level 10 Mastery</h4>
+            <p>👑 Expert-level programming skills unlocked!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings Tab -->
+  <div id="settings-tab" class="tab-content">
+    <div class="settings-header">
+      <h1>Settings</h1>
+    </div>
+
+    <div class="settings-section">
+      <h2>🎨 Appearance</h2>
+      <div class="setting-item">
+        <label>Theme:</label>
+        <select id="themeSelect" onchange="saveSettings()">
+          <option value="dark">Dark Mode (Default)</option>
+          <option value="light">Light Mode</option>
+        </select>
+      </div>
+      <div class="setting-item">
+        <label>Font Size:</label>
+        <select id="fontSizeSelect" onchange="saveSettings()">
+          <option value="small">Small</option>
+          <option value="medium" selected>Medium (Default)</option>
+          <option value="large">Large</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h2>🔔 Notifications</h2>
+      <div class="setting-item">
+        <label>
+          <input type="checkbox" id="emailNotif" checked onchange="saveSettings()"> Email Notifications
+        </label>
+        <p class="setting-desc">Receive updates about new lessons and achievements</p>
+      </div>
+      <div class="setting-item">
+        <label>
+          <input type="checkbox" id="pushNotif" checked onchange="saveSettings()"> Push Notifications
+        </label>
+        <p class="setting-desc">Get alerts for level ups and completed challenges</p>
+      </div>
+      <div class="setting-item">
+        <label>
+          <input type="checkbox" id="weeklyReminder" checked onchange="saveSettings()"> Weekly Reminder
+        </label>
+        <p class="setting-desc">Remind me to practice once a week</p>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h2>🔐 Privacy & Security</h2>
+      <div class="setting-item">
+        <label>
+          <input type="checkbox" id="publicProfile" checked onchange="saveSettings()"> Public Profile
+        </label>
+        <p class="setting-desc">Allow other learners to view your profile</p>
+      </div>
+      <div class="setting-item">
+        <label>
+          <input type="checkbox" id="shareStats" onchange="saveSettings()"> Share Statistics
+        </label>
+        <p class="setting-desc">Share your progress on social media</p>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h2>📊 Learning Preferences</h2>
+      <div class="setting-item">
+        <label>Difficulty Level:</label>
+        <select id="difficultySelect" onchange="saveSettings()">
+          <option value="beginner" selected>Beginner</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+      </div>
+      <div class="setting-item">
+        <label>Preferred Language:</label>
+        <select id="languageSelect" onchange="saveSettings()">
+          <option value="english" selected>English</option>
+          <option value="spanish">Spanish</option>
+          <option value="french">French</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="settings-section danger-zone">
+      <h2>⚠️ Account</h2>
+      <button class="btn-reset" onclick="resetProgress()">🔄 Reset Progress</button>
+      <p class="setting-desc">Clear all your data and start fresh</p>
+      <button class="btn-logout" onclick="logout()">🚪 Logout</button>
+      <p class="setting-desc">Sign out from your account</p>
+    </div>
+
+    <button class="btn-save" onclick="saveSettings()">💾 Save All Settings</button>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>🌍 LearnVerse</h4>
+      <p>Your Virtual Learning Platform</p>
+    </div>
+    <div class="footer-section">
+      <h4>📞 Contact Us</h4>
+      <p>Email: <a href="mailto:contact@learnverse.com">contact@learnverse.com</a></p>
+      <p>Phone: <a href="tel:+18005326">+1-800-5326</a></p>
+      <p>Support: <a href="mailto:support@learnverse.com">support@learnverse.com</a></p>
+    </div>
+    <div class="footer-section">
+      <h4>🔗 Follow Us</h4>
+      <p><a href="#">Twitter</a> | <a href="#">LinkedIn</a> | <a href="#">GitHub</a></p>
+    </div>
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <p><a href="index.html">Home</a> | <a href="map.html">Learning Map</a> | <a href="problems.html">Challenges</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>🚀 Learn like a game | 🎮 Play with knowledge | © 2026 LearnVerse. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

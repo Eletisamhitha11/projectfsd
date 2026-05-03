@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Learning Platform - Python Programming</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🌍 LearnVerse</h2>
+  <div class="nav-links">
+    <a href="map.html" class="btn-home">Back to Map</a>
+  </div>
+  <div class="stats">
+    <span>XP: <b id="xp">0</b></span>
+    <span>Level: <b id="level">1</b></span>
+  </div>
+</nav>
+
+<section class="language-header python-header">
+  <h1>🐍 Python Programming</h1>
+  <p>Master Data Science and Web Development with Python</p>
+</section>
+<section class="learning-class">
+
+<h2>🎬 Python Animated Lesson</h2>
+
+<div class="video-container">
+
+<video width="100%" controls>
+<source src="videos/python.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</section>
+<!-- Animated Learning Class -->
+<section class="learning-class">
+  <h2>🎓 Animated Learning Class</h2>
+  <div class="class-content">
+    <div class="animated-box">
+      <div class="code-animation">
+        <pre><code>def hello_python():
+    print("Welcome to Python!")
+    
+hello_python()</code></pre>
+      </div>
+    </div>
+    <div class="lesson-text">
+      <h3>What is Python?</h3>
+      <p>Python is a versatile, beginner-friendly programming language known for its simple syntax and powerful capabilities. It's widely used in data science, web development, and automation.</p>
+      <ul>
+        <li><strong>Easy to Learn:</strong> Clean and readable syntax</li>
+        <li><strong>Versatile:</strong> Used in web, data science, AI, and more</li>
+        <li><strong>Large Community:</strong> Extensive libraries and frameworks</li>
+        <li><strong>Interpreted:</strong> Code runs directly without compilation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Practical Lessons -->
+<section class="practical-lessons">
+  <h2>💻 Practical Lessons</h2>
+  <div class="lessons-grid">
+    <div class="lesson-card">
+      <h3>Lesson 1: Variables & Data Types</h3>
+      <p>Understand integers, strings, lists, and dictionaries in Python.</p>
+      <pre><code>name = "Python"
+age = 30
+skills = ["AI", "Data Science"]
+data = {"name": "John", "age": 25}</code></pre>
+      <button class="btn-lesson" onclick="addXP(10)">Mark as Complete</button>
+    </div>
+    <div class="lesson-card">
+      <h3>Lesson 2: Functions & Loops</h3>
+      <p>Create reusable functions and iterate through data.</p>
+      <pre><code>def greet(name):
+    return f"Hello, {name}!"
+
+for i in range(5):
+    print(greet("Python"))</code></pre>
+      <button class="btn-lesson" onclick="addXP(10)">Mark as Complete</button>
+    </div>
+    <div class="lesson-card">
+      <h3>Lesson 3: Data Analysis with Pandas</h3>
+      <p>Work with datasets and perform data manipulation.</p>
+      <pre><code>import pandas as pd
+df = pd.read_csv('data.csv')
+df.head()
+df.describe()</code></pre>
+      <button class="btn-lesson" onclick="addXP(10)">Mark as Complete</button>
+    </div>
+  </div>
+</section>
+
+<!-- Quiz Section -->
+<section class="quiz-section">
+
+<h2>❓ Python Quiz (Based on Video)</h2>
+
+<div id="quiz-container" class="quiz-container">
+
+<div class="quiz-question">
+<h3>Question 1: What function is used to display output in Python?</h3>
+
+<div class="quiz-options">
+<label>
+<input type="radio" name="q1" value="a">
+print()
+</label>
+
+<label>
+<input type="radio" name="q1" value="b">
+echo()
+</label>
+
+<label>
+<input type="radio" name="q1" value="c">
+display()
+</label>
+</div>
+
+</div>
+
+
+<div class="quiz-question">
+<h3>Question 2: Which symbol is used for indentation in Python?</h3>
+
+<div class="quiz-options">
+<label>
+<input type="radio" name="q2" value="a">
+Curly brackets {}
+</label>
+
+<label>
+<input type="radio" name="q2" value="b">
+Spaces / Tabs
+</label>
+
+<label>
+<input type="radio" name="q2" value="c">
+Semicolon ;
+</label>
+</div>
+
+</div>
+
+
+<div class="quiz-question">
+<h3>Question 3: Which keyword is used to create a function in Python?</h3>
+
+<div class="quiz-options">
+<label>
+<input type="radio" name="q3" value="a">
+function
+</label>
+
+<label>
+<input type="radio" name="q3" value="b">
+def
+</label>
+
+<label>
+<input type="radio" name="q3" value="c">
+create
+</label>
+</div>
+
+</div>
+
+</div>
+
+<button class="btn-submit" onclick="submitQuiz('python')">
+Submit Quiz
+</button>
+
+</section>
+<footer>
+  🚀 Learn like a game | 🎮 Play with knowledge
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

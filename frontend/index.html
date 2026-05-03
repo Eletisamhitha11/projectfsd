@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Learning Platform - LearnVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+
+<nav class="navbar">
+  <h2 class="logo">🌍 LearnVerse</h2>
+
+  <div id="user-section" style="display:none;">
+    <span>Welcome, <span id="username"></span>!</span>
+    <span>XP: <b id="xp">0</b></span>
+    <span>Level: <b id="level">1</b></span>
+    <button onclick="logout()">Logout</button>
+  </div>
+</nav>
+
+<section class="home-hero">
+
+<div class="home-content">
+
+<h1>Welcome to LearnVerse</h1>
+
+<p>Master Programming Languages Through Interactive Quests</p>
+
+<p class="subtitle">
+Learn Java, Python, DSA and more while leveling up your skills!
+</p>
+<a href="map.html" class="btn-enter">
+Enter the Learning World 🚀
+</a>
+
+</div>
+
+</section>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h4>🌍 LearnVerse</h4>
+      <p>Your Virtual Learning Platform</p>
+    </div>
+    <div class="footer-section">
+      <h4>📞 Contact Us</h4>
+      <p>Email: <a href="mailto:contact@learnverse.com">contact@learnverse.com</a></p>
+      <p>Phone: <a href="tel:+18005326">+1-800-5326</a></p>
+      <p>Support: <a href="mailto:support@learnverse.com">support@learnverse.com</a></p>
+    </div>
+    <div class="footer-section">
+      <h4>🔗 Follow Us</h4>
+      <p><a href="#">Twitter</a> | <a href="#">LinkedIn</a> | <a href="#">GitHub</a></p>
+    </div>
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <p><a href="index.html">Home</a> | <a href="map.html">Learning Map</a> | <a href="problems.html">Challenges</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>🚀 Learn like a game | 🎮 Play with knowledge | © 2026 LearnVerse. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Auth Modal -->
+<div id="authModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeAuthModal()">&times;</span>
+    <div id="login-form">
+      <h2>Login</h2>
+      <input type="email" id="login-email" placeholder="Email" required>
+      <input type="password" id="login-password" placeholder="Password" required>
+      <button onclick="handleLogin()">Login</button>
+      <p>Don't have an account? <a href="#" onclick="switchAuthForm('register')">Register</a></p>
+    </div>
+    <div id="register-form" style="display: none;">
+      <h2>Register</h2>
+      <input type="text" id="register-username" placeholder="Username" required>
+      <input type="email" id="register-email" placeholder="Email" required>
+      <input type="password" id="register-password" placeholder="Password" required>
+      <button onclick="handleRegister()">Register</button>
+      <p>Already have an account? <a href="#" onclick="switchAuthForm('login')">Login</a></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

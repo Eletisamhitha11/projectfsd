@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Learning Platform - Java Programming</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🌍 LearnVerse</h2>
+  <div class="nav-links">
+    <a href="map.html" class="btn-home">Back to Map</a>
+  </div>
+  <div class="stats">
+    <span>XP: <b id="xp">0</b></span>
+    <span>Level: <b id="level">1</b></span>
+  </div>
+</nav>
+
+
+<section class="language-header java-header">
+  <h1>☕ Java Programming</h1>
+  <p>Master Object-Oriented Programming with Java</p>
+</section>
+<section class="learning-class">
+
+<h2>🎬 Java Animated Lesson</h2>
+
+<div class="video-container">
+
+<video width="100%" controls>
+<source src="videos/java.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</section>
+<section class="quiz-section">
+
+<h2>☕ Java Quiz</h2>
+
+<div id="quiz-container">
+
+<div class="quiz-question">
+<h3>1️⃣ What does JVM stand for?</h3>
+
+<label>
+<input type="radio" name="q1" value="a">
+Java Virtual Machine
+</label>
+
+<label>
+<input type="radio" name="q1" value="b">
+Java Variable Method
+</label>
+
+<label>
+<input type="radio" name="q1" value="c">
+Java Visual Model
+</label>
+
+</div>
+
+
+<div class="quiz-question">
+<h3>2️⃣ Which method is the starting point of a Java program?</h3>
+
+<label>
+<input type="radio" name="q2" value="a">
+start()
+</label>
+
+<label>
+<input type="radio" name="q2" value="b">
+main()
+</label>
+
+<label>
+<input type="radio" name="q2" value="c">
+run()
+</label>
+
+</div>
+
+
+<div class="quiz-question">
+<h3>3️⃣ Which keyword is used to create an object in Java?</h3>
+
+<label>
+<input type="radio" name="q3" value="a">
+object
+</label>
+
+<label>
+<input type="radio" name="q3" value="b">
+new
+</label>
+
+<label>
+<input type="radio" name="q3" value="c">
+class
+</label>
+
+</div>
+
+</div>
+
+<button onclick="checkJavaQuiz()">Submit Quiz</button>
+
+</section>
+<!-- Animated Learning Class -->
+<section class="learning-class">
+  <h2>🎓 Animated Learning Class</h2>
+  <div class="class-content">
+    <div class="animated-box">
+      <div class="code-animation">
+        <pre><code>public class HelloJava {
+  public static void main(String[] args) {
+    System.out.println("Welcome to Java!");
+  }
+}</code></pre>
+      </div>
+    </div>
+    <div class="lesson-text">
+      <h3>What is Java?</h3>
+      <p>Java is a robust, object-oriented programming language used for building large-scale applications. It follows the "Write Once, Run Anywhere" (WORA) principle.</p>
+      <ul>
+        <li><strong>Object-Oriented:</strong> Everything is organized around objects</li>
+        <li><strong>Platform Independent:</strong> Runs on any system with JVM</li>
+        <li><strong>Secure:</strong> Built-in security features</li>
+        <li><strong>Robust:</strong> Strong exception handling</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Practical Lessons -->
+<section class="practical-lessons">
+  <h2>💻 Practical Lessons</h2>
+  <div class="lessons-grid">
+    <div class="lesson-card">
+      <h3>Lesson 1: Variables & Data Types</h3>
+      <p>Learn about int, String, boolean, and other data types in Java.</p>
+      <pre><code>int age = 25;
+String name = "Java";
+boolean isActive = true;</code></pre>
+      <button class="btn-lesson" onclick="addXP(10)">Mark as Complete</button>
+    </div>
+    <div class="lesson-card">
+      <h3>Lesson 2: Control Structures</h3>
+      <p>Master if-else, loops, and switch statements.</p>
+      <pre><code>if (age >= 18) {
+  System.out.println("Adult");
+}
+for (int i = 0; i < 10; i++) {
+  System.out.println(i);
+}</code></pre>
+      <button class="btn-lesson" onclick="addXP(10)">Mark as Complete</button>
+    </div>
+    <div class="lesson-card">
+      <h3>Lesson 3: Classes & Objects</h3>
+      <p>Create and work with classes, constructors, and methods.</p>
+      <pre><code>public class Car {
+  String model;
+  Car(String model) {
+    this.model = model;
+  }
+}</code></pre>
+      <button class="btn-lesson" onclick="addXP(10)">Mark as Complete</button>
+    </div>
+  </div>
+</section>
+
+<section id="quiz-section" style="display:none;">
+   <h2>Java Quiz</h2>
+
+   <p>1. What does JVM stand for?</p>
+
+   <input type="radio" name="q1"> Java Virtual Machine<br>
+   <input type="radio" name="q1"> Java Version Model<br>
+
+   <br>
+
+   <button onclick="submitQuiz()">Submit Quiz</button>
+</section>
+
+<footer>
+  🚀 Learn like a game | 🎮 Play with knowledge
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

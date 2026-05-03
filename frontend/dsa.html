@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Learning Platform - JavaScript Programming</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🌍 LearnVerse</h2>
+  <div class="nav-links">
+    <a href="map.html" class="btn-home">Back to Map</a>
+  </div>
+  <div class="stats">
+    <span>XP: <b id="xp">0</b></span>
+    <span>Level: <b id="level">1</b></span>
+  </div>
+</nav>
+
+<section class="language-header js-header">
+  <h1>📊 Data Structures & Algorithms</h1>
+  <p>Master problem solving and coding interview skills</p>
+</section>
+<section class="learning-class">
+
+<h2>🎬 DSA Animated Lesson</h2>
+
+<div class="video-container">
+
+<video width="100%" controls>
+<source src="videos/DSA.mp4" type="video/mp4">
+</video>
+
+</div>
+
+</section>
+<!-- Animated Learning Class -->
+<section class="learning-class">
+  <h2>🎓 Animated Learning Class</h2>
+  <div class="class-content">
+    <div class="animated-box">
+      <div class="code-animation">
+        <pre><code>int binarySearch(int arr[], int n, int target){
+    int left = 0, right = n - 1;
+
+    while(left <= right){
+        int mid = (left + right) / 2;
+
+        if(arr[mid] == target)
+            return mid;
+
+        if(arr[mid] < target)
+            left = mid + 1;
+        else
+            right = mid - 1;
+    }
+
+    return -1;
+}</code></pre>
+      </div>
+    </div>
+    <div class="lesson-text">
+      <h2>📊 Animated DSA Learning Class</h2>
+
+<h3>What is Data Structures & Algorithms?</h3>
+
+<p>
+Data Structures and Algorithms (DSA) help organize data efficiently and solve problems using optimized logic.
+They are the foundation of coding interviews and competitive programming.
+</p>
+      <ul>
+<li>✔ Arrays & Strings</li>
+<li>✔ Linked Lists</li>
+<li>✔ Trees & Graphs</li>
+<li>✔ Sorting & Searching Algorithms</li>
+</ul>
+    </div>
+  </div>
+</section>
+
+<!-- Practical Lessons -->
+<section class="practical-lessons">
+  <h2>💻 Practical Lessons</h2>
+  <div class="lessons-grid">
+    <div class="lesson-card">
+<h3>Lesson 1: Arrays & Strings</h3>
+<p>Learn how to store and manipulate sequences of data efficiently.</p>
+</div>
+
+<div class="lesson-card">
+<h3>Lesson 2: Linked Lists</h3>
+<p>Understand nodes, pointers, and dynamic data structures.</p>
+</div>
+
+<div class="lesson-card">
+<h3>Lesson 3: Trees & Graphs</h3>
+<p>Explore hierarchical data structures and traversal algorithms.</p>
+</div>
+  </div>
+</section>
+
+<!-- Quiz Section -->
+<section class="quiz-section">
+
+<h2>❓ DSA Quiz Challenge</h2>
+
+<div id="quiz-container" class="quiz-container">
+
+<div class="quiz-question">
+
+<h3>Question 1: What does DSA stand for?</h3>
+
+<div class="quiz-options">
+
+<label>
+<input type="radio" name="q1" value="a">
+Data System Architecture
+</label>
+
+<label>
+<input type="radio" name="q1" value="b">
+Data Structures and Algorithms
+</label>
+
+<label>
+<input type="radio" name="q1" value="c">
+Digital Storage Algorithm
+</label>
+
+</div>
+</div>
+
+
+<div class="quiz-question">
+
+<h3>Question 2: Which data structure follows LIFO order?</h3>
+
+<div class="quiz-options">
+
+<label>
+<input type="radio" name="q2" value="a">
+Queue
+</label>
+
+<label>
+<input type="radio" name="q2" value="b">
+Stack
+</label>
+
+<label>
+<input type="radio" name="q2" value="c">
+Array
+</label>
+
+</div>
+</div>
+
+
+<div class="quiz-question">
+
+<h3>Question 3: Which algorithm is used to search efficiently in a sorted array?</h3>
+
+<div class="quiz-options">
+
+<label>
+<input type="radio" name="q3" value="a">
+Linear Search
+</label>
+
+<label>
+<input type="radio" name="q3" value="b">
+Bubble Sort
+</label>
+
+<label>
+<input type="radio" name="q3" value="c">
+Binary Search
+</label>
+
+</div>
+</div>
+
+</div>
+
+<button class="btn-submit" onclick="submitQuiz('dsa')">
+Submit Quiz
+</button>
+
+</section>
+
+<footer>
+  🚀 Learn like a game | 🎮 Play with knowledge
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

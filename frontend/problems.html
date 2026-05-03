@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Learning Platform - Programming Challenges</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h2>🌍 LearnVerse</h2>
+  <div class="nav-links">
+    <a href="map.html" class="btn-home">Back to Map</a>
+    <a href="index.html" class="btn-home">Home</a>
+  </div>
+  <div class="stats">
+    <span>XP: <b id="xp">0</b></span>
+    <span>Level: <b id="level">1</b></span>
+  </div>
+</nav>
+
+<section class="language-header problems-header">
+  <h1>⚙️ Solve Programming Problems</h1>
+  <p>Challenge yourself with real-world coding problems</p>
+</section>
+
+<!-- Difficulty Filter -->
+<div class="difficulty-buttons">
+
+<button class="difficulty-btn active" onclick="filterProblems('all', this)">
+All Problems
+</button>
+
+<button class="difficulty-btn" onclick="filterProblems('easy', this)">
+Easy
+</button>
+
+<button class="difficulty-btn" onclick="filterProblems('medium', this)">
+Medium
+</button>
+
+<button class="difficulty-btn" onclick="filterProblems('hard', this)">
+Hard
+</button>
+
+</div>
+
+<!-- Problems Grid -->
+<section class="problems-section">
+  <h2>📋 Available Challenges</h2>
+  <div class="problems-grid">
+    
+    <!-- Problem Card 1 -->
+    <div class="problem-card easy" onclick="openProblem(1)">
+      <div class="problem-header">
+        <h3>Palindrome Checker</h3>
+        <span class="difficulty-badge easy-badge">Easy</span>
+      </div>
+      <p class="problem-description">Write a function to check if a string is a palindrome.</p>
+      <div class="problem-meta">
+        <span>💰 100 XP</span>
+        <span>⏱️ 10 min</span>
+      </div>
+      <div class="problem-languages">
+        <span class="lang-tag java-tag">Java</span>
+        <span class="lang-tag python-tag">Python</span>
+      </div>
+    </div>
+
+    <!-- Problem Card 2 -->
+    <div class="problem-card easy" onclick="openProblem(2)">
+      <div class="problem-header">
+        <h3>FizzBuzz</h3>
+        <span class="difficulty-badge easy-badge">Easy</span>
+      </div>
+      <p class="problem-description">Print numbers 1-100, replacing multiples of 3 with Fizz, 5 with Buzz.</p>
+      <div class="problem-meta">
+        <span>💰 100 XP</span>
+        <span>⏱️ 10 min</span>
+      </div>
+      <div class="problem-languages">
+        <span class="lang-tag java-tag">Java</span>
+        <span class="lang-tag python-tag">Python</span>
+        <span class="lang-tag js-tag">JavaScript</span>
+      </div>
+    </div>
+
+    <!-- Problem Card 3 -->
+    <div class="problem-card medium" onclick="openProblem(3)">
+      <div class="problem-header">
+        <h3>Two Sum</h3>
+        <span class="difficulty-badge medium-badge">Medium</span>
+      </div>
+      <p class="problem-description">Find two numbers in an array that add up to a target.</p>
+      <div class="problem-meta">
+        <span>💰 250 XP</span>
+        <span>⏱️ 20 min</span>
+      </div>
+      <div class="problem-languages">
+        <span class="lang-tag java-tag">Java</span>
+        <span class="lang-tag python-tag">Python</span>
+        <span class="lang-tag js-tag">JavaScript</span>
+      </div>
+    </div>
+
+    <!-- Problem Card 4 -->
+    <div class="problem-card medium" onclick="openProblem(4)">
+      <div class="problem-header">
+        <h3>Reverse String</h3>
+        <span class="difficulty-badge medium-badge">Medium</span>
+      </div>
+      <p class="problem-description">Reverse a string without using built-in reverse functions.</p>
+      <div class="problem-meta">
+        <span>💰 200 XP</span>
+        <span>⏱️ 15 min</span>
+      </div>
+      <div class="problem-languages">
+        <span class="lang-tag java-tag">Java</span>
+        <span class="lang-tag python-tag">Python</span>
+        <span class="lang-tag js-tag">JavaScript</span>
+      </div>
+    </div>
+
+    <!-- Problem Card 5 -->
+    <div class="problem-card hard" onclick="openProblem(5)">
+      <div class="problem-header">
+        <h3>Binary Search</h3>
+        <span class="difficulty-badge hard-badge">Hard</span>
+      </div>
+      <p class="problem-description">Implement binary search to find an element in a sorted array.</p>
+      <div class="problem-meta">
+        <span>💰 400 XP</span>
+        <span>⏱️ 30 min</span>
+      </div>
+      <div class="problem-languages">
+        <span class="lang-tag java-tag">Java</span>
+        <span class="lang-tag python-tag">Python</span>
+        <span class="lang-tag js-tag">JavaScript</span>
+      </div>
+    </div>
+
+    <!-- Problem Card 6 -->
+    <div class="problem-card hard" onclick="openProblem(6)">
+      <div class="problem-header">
+        <h3>Longest Substring</h3>
+        <span class="difficulty-badge hard-badge">Hard</span>
+      </div>
+      <p class="problem-description">Find the longest substring without repeating characters.</p>
+      <div class="problem-meta">
+        <span>💰 500 XP</span>
+        <span>⏱️ 45 min</span>
+      </div>
+      <div class="problem-languages">
+        <span class="lang-tag java-tag">Java</span>
+        <span class="lang-tag python-tag">Python</span>
+        <span class="lang-tag js-tag">JavaScript</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Problem Detail Modal -->
+<div id="problemModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeProblem()">&times;</span>
+    <div id="problemDetail"></div>
+  </div>
+</div>
+
+<footer>
+  🚀 Learn like a game | 🎮 Play with knowledge
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
